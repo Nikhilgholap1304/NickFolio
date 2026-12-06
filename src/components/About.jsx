@@ -35,19 +35,16 @@ const About = () => {
             first-letter:text-[1.3rem]
           first-letter:float-left first-letter:bg-[#232323] first-letter:font-bold first-letter:mr-2"
             >
-              Hey! I'm Nikhil N Gholap, if you haven't gathered that by now. I'm
-              an aspiring full-stack developer cuz just freshly pulled completed
-              my BSc.IT degree. well, I'm probably specialized in react, sort of
+              Hey! I'm Nikhil N Gholap, if you haven't gathered that by now. I have been in the industry for 2.5+ yrs as a Frontend developer and a Team Lead. well, I'm probably specialized in Frontend, sort of
               you can say has enough skill regarding 'MERN' stack.
             </p>
           </Reveal>
           <Reveal>
             <p className="mb-6 font-Poppins font-extralight  lg:text-lg text-base text-[#ebecf3]">
               So I'm suppose to reveal some of my skills thereby you could
-              scrutinize my value over assumptions, then behold - React, Node
+              scrutinize my value over assumptions, then behold - Jquery, Kendo, React, Typescript, Node
               js, Express js, MongoDB, Rest API's, SCSS, Tailwind, MUI,
-              Primereact, Bootstrap, Framer motion, FireBase (in learning
-              progress),etc. Besides I typically learn from mistakes i.e gaining
+              Primereact, Bootstrap, Framer motion, SQL, Python, Got my slight hands on (Php, C#) etc. Besides I typically learn from mistakes i.e gaining
               experience is all the way matters.
             </p>
           </Reveal>

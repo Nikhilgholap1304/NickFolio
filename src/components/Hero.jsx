@@ -113,7 +113,7 @@ const Hero = () => {
               </span>
             </h1>
             <p className="body-1 mt-4 relative text-nowrap">
-              <Reveal>An Aspiring Full-Stack Developer</Reveal>
+              <Reveal>An Elite Full-Stack Developer</Reveal>
               <motion.span
                 drag
                 dragConstraints={{ left: 0, right: 0, top: 0, bottom: 0 }}
